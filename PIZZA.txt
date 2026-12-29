@@ -1,0 +1,49 @@
+body{
+font-fanily: arial, sans-serif;
+margin: @px;
+background: #fSFSfs;
+padding: 20px;
+
+}
+
+h2(
+text-align: center;
+margin-botton: 20px;
+
+}
+
+-grid{
+display: grid;
+grid-template-columns: repeat(4 ,1fr);
+gap: 20px
+
+}
+
+~card{
+background: #FFF;
+border-radius: 8px;
+
+}
+
+~card{
+background: #FFF;
+border-radius: 8px;
+box-shadow: © 4px 8px rgba(9,0,0,0.1);
+padding: 16px;
+text-align: center;
+
+}
+
+card ing{
+
+width: 100%;
+
+height: 150px;
+object-Fit: cover;
+border-radius: 6px;
+margin-botton: 10px;
+}
+
+.card h3(
+font-size: 18px;
+margin: 8px 0;
